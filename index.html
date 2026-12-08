@@ -1,0 +1,719 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>撸撸撸撸撸_撸撸文化体验指南_撸撸生活社区推荐</title>
+<meta name="description" content="撸撸撸撸撸是专注轻松治愈生活方式的品牌社区，这里汇聚撸猫撸狗、撸串夜谈、撸片放松与撸铁健身等日常体验，带你找到属于自己的慢生活节奏。">
+<meta name="keywords" content="撸撸撸撸撸,撸撸文化,撸猫撸狗,撸串夜市,撸铁健身">
+<link rel="canonical" href="https://www.lulululu.example/">
+<meta property="og:title" content="撸撸撸撸撸_撸撸文化体验指南_撸撸生活社区推荐">
+<meta property="og:description" content="撸撸撸撸撸是专注轻松治愈生活方式的品牌社区，带你找到属于自己的慢生活节奏。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#3f6f8f;
+  --brand-dark:#2b4f68;
+  --brand-soft:#e6eef4;
+  --accent:#e08a3c;
+  --accent-soft:#fdf0e2;
+  --ink:#22303a;
+  --ink-2:#4c5f6c;
+  --line:#d5e0e8;
+  --bg:#f7fafc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(34,48,58,.08);
+  --shadow-hover:0 12px 30px rgba(34,48,58,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover{color:var(--accent);}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;}
+h1{font-size:clamp(1.6rem,3.4vw,2.5rem);}
+h2{font-size:clamp(1.3rem,2.4vw,1.85rem);}
+h3{font-size:clamp(1.05rem,1.7vw,1.25rem);}
+p{margin:0 0 1em;}
+ul{margin:0 0 1em;padding-left:1.2em;}
+.container{width:min(1160px,92%);margin-inline:auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:12px;top:12px;z-index:99;background:var(--accent);color:#fff;padding:8px 14px;border-radius:8px;}
+
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(63,111,143,.96);
+  backdrop-filter:blur(6px);
+  box-shadow:0 2px 12px rgba(34,48,58,.18);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;color:#fff;font-weight:700;font-size:1.15rem;letter-spacing:.5px;}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px rgba(224,138,60,.28);}
+nav.main-nav ul{display:flex;gap:1.3rem;list-style:none;margin:0;padding:0;}
+nav.main-nav a{color:#eaf3f9;font-size:.95rem;padding:.3rem .1rem;border-bottom:2px solid transparent;transition:.25s;}
+nav.main-nav a:hover,nav.main-nav a:focus{color:#fff;border-bottom-color:var(--accent);}
+.nav-toggle{display:none;background:none;border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:8px;padding:.35rem .7rem;font-size:1.1rem;cursor:pointer;}
+.nav-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+
+.hero{
+  background:linear-gradient(135deg,#3f6f8f 0%,#31586f 55%,#274a5e 100%);
+  color:#f2f7fa;padding:clamp(2.4rem,6vw,4.6rem) 0;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-120px;bottom:-140px;width:420px;height:420px;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,138,60,.35),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1;}
+.hero h1{color:#fff;margin-bottom:.5em;}
+.hero .lead{color:#d8e7f1;font-size:clamp(.98rem,1.6vw,1.1rem);max-width:36em;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.4rem;padding:0;list-style:none;}
+.hero-tags li{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);border-radius:999px;padding:.3rem .9rem;font-size:.86rem;color:#eef6fb;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem;}
+.btn{display:inline-block;border-radius:999px;padding:.7rem 1.5rem;font-weight:600;font-size:.95rem;cursor:pointer;border:2px solid transparent;transition:.25s;}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:#c9772c;color:#fff;transform:translateY(-2px);}
+.btn-ghost{border-color:rgba(255,255,255,.7);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);}
+
+section{padding:clamp(2.4rem,5vw,4rem) 0;}
+section:nth-of-type(odd){background:#fff;}
+.section-head{max-width:760px;margin-bottom:2rem;}
+.section-head p{color:var(--ink-2);margin:0;}
+.eyebrow{display:inline-block;font-size:.82rem;letter-spacing:.18em;color:var(--accent);font-weight:700;margin-bottom:.4rem;}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#b9cddb;}
+.card h3{margin-top:.2em;color:var(--brand-dark);}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:.6em;}
+.card .meta{font-size:.8rem;color:#7d909d;}
+
+figure.media{margin:0;}
+figure.media img{border-radius:var(--radius);width:100%;object-fit:cover;}
+figcaption{font-size:.82rem;color:#7d909d;margin-top:.5rem;text-align:center;}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+
+.feature-list{list-style:none;padding:0;margin:0;display:grid;gap:.9rem;}
+.feature-list li{display:grid;grid-template-columns:auto 1fr;gap:.8rem;align-items:start;}
+.feature-list .num{
+  width:2rem;height:2rem;border-radius:50%;background:var(--brand-soft);color:var(--brand-dark);
+  display:grid;place-items:center;font-weight:700;font-size:.9rem;flex:none;
+}
+.feature-list strong{display:block;color:var(--brand-dark);}
+
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:600;
+  color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:1rem;cursor:pointer;
+}
+.faq-q:hover{background:var(--brand-soft);}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;}
+.faq-q .arrow{transition:transform .3s;color:var(--accent);font-weight:700;}
+.faq-item.open .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease;padding:0 1.2rem;color:var(--ink-2);font-size:.94rem;}
+.faq-item.open .faq-a{padding:0 1.2rem 1.1rem;}
+
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem 1rem;font-size:.88rem;cursor:pointer;transition:.25s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;gap:.5rem;flex:1;min-width:220px;margin-left:auto;}
+.search-box input{
+  width:100%;padding:.55rem .9rem;border:1px solid var(--line);border-radius:999px;font-size:.9rem;
+  font-family:inherit;color:var(--ink);background:#fff;
+}
+.search-box input:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent);}
+.no-result{color:var(--ink-2);font-size:.94rem;display:none;}
+
+.post-list{display:grid;gap:1rem;}
+.post{
+  display:grid;grid-template-columns:120px 1fr auto;gap:1.2rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;transition:.28s;
+}
+.post:hover{box-shadow:var(--shadow-hover);border-color:#b9cddb;transform:translateY(-3px);}
+.post img{width:120px;height:88px;object-fit:cover;border-radius:10px;}
+.post h3{margin:0 0 .25em;font-size:1.05rem;}
+.post p{margin:0;font-size:.88rem;color:var(--ink-2);}
+.post .tag{display:inline-block;font-size:.75rem;background:var(--accent-soft);color:#a25e1c;border-radius:6px;padding:.1rem .5rem;margin-top:.4rem;}
+.post-actions{display:flex;flex-direction:column;gap:.5rem;align-items:flex-end;}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .8rem;font-size:.82rem;
+  cursor:pointer;color:var(--ink-2);transition:.25s;white-space:nowrap;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);}
+.icon-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a25e1c;}
+.icon-btn.saved{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1rem;box-shadow:var(--shadow);}
+.stat b{display:block;font-size:clamp(1.5rem,3vw,2rem);color:var(--brand-dark);}
+.stat span{font-size:.86rem;color:var(--ink-2);}
+
+.quote-band{
+  background:linear-gradient(120deg,var(--brand-soft),#f3f8fb);
+  border-block:1px solid var(--line);
+}
+.quote-band blockquote{
+  margin:0;max-width:820px;margin-inline:auto;text-align:center;font-size:clamp(1.05rem,2vw,1.3rem);
+  color:var(--brand-dark);line-height:1.9;
+}
+.quote-band cite{display:block;margin-top:1rem;font-style:normal;font-size:.9rem;color:var(--ink-2);}
+
+.site-footer{background:#25414f;color:#c6d8e3;padding:3rem 0 1.6rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem;}
+.site-footer a{color:#c6d8e3;font-size:.9rem;}
+.site-footer a:hover{color:var(--accent);}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.16);margin-top:2.2rem;padding-top:1.2rem;font-size:.82rem;color:#9db3c0;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;}
+
+#toTop{
+  position:fixed;right:clamp(14px,3vw,28px);bottom:clamp(14px,3vw,28px);z-index:60;
+  width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.2rem;
+  box-shadow:0 8px 20px rgba(34,48,58,.3);cursor:pointer;opacity:0;visibility:hidden;transition:.3s;
+}
+#toTop.show{opacity:1;visibility:visible;}
+#toTop:hover{background:var(--accent);}
+
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,20px);background:#22303a;color:#fff;
+  padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;visibility:hidden;transition:.3s;z-index:80;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{max-width:560px;margin-inline:auto;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  nav.main-nav{
+    position:absolute;top:100%;left:0;right:0;background:var(--brand-dark);
+    border-top:1px solid rgba(255,255,255,.16);max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  nav.main-nav.open{max-height:420px;}
+  nav.main-nav ul{flex-direction:column;gap:0;padding:.6rem 0;}
+  nav.main-nav li{padding:0 6%;}
+  nav.main-nav a{display:block;padding:.75rem 0;border-bottom:1px solid rgba(255,255,255,.1);}
+  .nav-toggle{display:block;}
+  .grid-3,.grid-2,.split{grid-template-columns:1fr;}
+  .post{grid-template-columns:88px 1fr;gap:.9rem;}
+  .post img{width:88px;height:70px;}
+  .post-actions{flex-direction:row;grid-column:1 / -1;justify-content:flex-start;flex-wrap:wrap;}
+  .footer-grid{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"撸撸撸撸撸",
+  "url":"https://www.lulululu.example/",
+  "description":"撸撸撸撸撸是专注轻松治愈生活方式的品牌社区，汇聚撸猫撸狗、撸串夜谈、撸片放松与撸铁健身等日常体验。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"撸撸撸撸撸社区",
+    "foundingDate":"2019-05-18",
+    "areaServed":"中国",
+    "knowsAbout":["撸猫","撸狗","撸串","撸铁","慢生活"]
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="撸撸撸撸撸 首页">
+      <span class="dot" aria-hidden="true"></span>
+      撸撸撸撸撸
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#culture">撸撸文化</a></li>
+        <li><a href="#scenes">日常场景</a></li>
+        <li><a href="#journal">体验手记</a></li>
+        <li><a href="#data">社区数据</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <h1>撸撸撸撸撸</h1>
+        <p class="lead">一个把“撸”字过成日常仪式感的生活方式品牌社区。我们相信，撸猫时的呼噜声、撸串时的烟火气、撸铁后的畅快感，都是让生活慢下来、暖起来的小确幸。撸撸撸撸撸从城市街角出发，把治愈与陪伴带进每一段平凡时光。</p>
+        <ul class="hero-tags">
+          <li>撸猫撸狗</li>
+          <li>撸串夜谈</li>
+          <li>撸片放松</li>
+          <li>撸铁自律</li>
+          <li>慢生活提案</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#scenes">探索日常场景</a>
+          <a class="btn btn-ghost" href="#journal">阅读体验手记</a>
+        </div>
+      </div>
+      <figure class="media hero-figure">
+        <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=900&q=70" alt="撸撸撸撸撸社区里一只被温柔抚摸的家猫安静打呼噜" width="900" height="640" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="culture">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">BRAND CULTURE · 撸撸文化</span>
+        <h2>撸撸撸撸撸：把松弛感做成一种日常文化</h2>
+        <p>撸撸撸撸撸并不贩卖焦虑，而是提供一种可被实践的生活节奏。我们围绕“撸”这个动作延展出四条主线：与宠物相处的温柔、与朋友围坐的热闹、与影像独处的沉静、与自己身体对话的坚持。每一条主线，都是一次把注意力从屏幕收回现实的练习。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>温柔相伴的撸猫撸狗</h3>
+          <p>在撸撸撸撸撸的线下空间，领养家庭与流浪动物之间多了一条缓冲带。人们先学会观察、再学会抚摸，最后把一只小动物带回家。撸，是最轻的靠近方式。</p>
+          <span class="meta">社区共创 · 领养日每两周一次</span>
+        </article>
+        <article class="card">
+          <h3>烟火围坐的撸串夜谈</h3>
+          <p>夏夜的街边，一把串、一桌人，话题从工作聊到童年。撸串从来不是吃本身，而是把一天的情绪慢慢烤熟，再分给身边的人。撸撸撸撸撸记录每一场不赶时间的夜谈。</p>
+          <span class="meta">城市夜游 · 已走过 37 座城</span>
+        </article>
+        <article class="card">
+          <h3>影像独处的撸片时光</h3>
+          <p>选一部老片，把灯调暗，再配一杯热饮。撸片讲究的是不被打断的专注，撸撸撸撸撸编辑部每周整理一份适合独处观看的片单，让夜晚有处安放。</p>
+          <span class="meta">每周五更新 · 主题片单</span>
+        </article>
+        <article class="card">
+          <h3>与自己较劲的撸铁自律</h3>
+          <p>撸铁不是为了追赶谁，而是给身体一次被认真对待的机会。撸撸撸撸撸与城市小型健身房合作，推出新手友好的力量入门课，从一根空杠开始。</p>
+          <span class="meta">新手友好 · 每周三晚间</span>
+        </article>
+        <article class="card">
+          <h3>不赶时间的慢生活提案</h3>
+          <p>我们相信慢不是懒，而是一种主动选择的节奏。撸撸撸撸撸把“撸”当作提示音：该停下、该靠近、该好好吃一顿、该睡个饱觉了。</p>
+          <span class="meta">品牌主张 · 松弛有度</span>
+        </article>
+        <article class="card">
+          <h3>社区里真实发生的连接</h3>
+          <p>从一次撸猫志愿活动，到一场撸串拼桌，再到一副共享哑铃，撸撸撸撸撸让陌生人之间有了自然的接口。连接不需要宏大理由，一次撸就够。</p>
+          <span class="meta">成员共创 · 城市群组</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes">
+    <div class="container">
+      <div class="split">
+        <div>
+          <span class="eyebrow">SCENES · 日常场景</span>
+          <h2>撸撸撸撸撸的四时日常</h2>
+          <p>我们把一年拆成四种温度，让撸撸撸撸撸的体验跟着季节走。春天适合带着狗去河边走一段长路；夏天要把夜宵摊坐到路灯亮起；秋天的午后最配一部老电影；冬天则适合在器械区把身体重新焐热。每一个场景都真实、可参与，也欢迎你自己定义。</p>
+          <ul class="feature-list">
+            <li><span class="num">01</span><div><strong>春 · 遛弯与重新认识邻居</strong>社区发起“一狗一走”计划，每周六上午沿河步道集合，牵狗的人自然聚成小队伍，宠物成为最好的开场白。</div></li>
+            <li><span class="num">02</span><div><strong>夏 · 一条街的深夜食堂</strong>撸串地图每年更新，标注营业到凌晨的小摊与老店，附上主理人推荐与排队时长参考，避免远道而来扑空。</div></li>
+            <li><span class="num">03</span><div><strong>秋 · 关灯后的私人影院</strong>撸片指南按月推出主题组合，从公路片到厨房美食片，配套一份三十分钟就能做好的深夜茶点。</div></li>
+            <li><span class="num">04</span><div><strong>冬 · 从空杠开始的力量课</strong>撸铁冬季营不设体型门槛，教练更关注动作是否标准、呼吸是否顺畅，让坚持变成一件不痛苦的事。</div></li>
+          </ul>
+        </div>
+        <figure class="media">
+          <img src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?auto=format&fit=crop&w=800&q=70" alt="撸撸撸撸撸夏日夜晚的街边撸串摊位与围坐聊天的人群" width="800" height="600" loading="lazy">
+          <figcaption>夏夜街角的撸串摊位，是撸撸撸撸撸最热闹的线下场景之一</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote-band">
+    <div class="container">
+      <blockquote>
+        “撸撸撸撸撸教会我的，不是怎么把日子填满，而是怎么在一天里留出二十分钟，认真撸一只猫、撸一串肉、撸一组杠铃。”
+        <cite>—— 社区成员 阿岚，加入撸撸撸撸撸四年</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <section id="journal">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">JOURNAL · 体验手记</span>
+        <h2>撸撸撸撸撸社区手记精选</h2>
+        <p>这里收录成员亲身经历的片段，有撸猫时被抓伤的小狼狈，有撸串拼桌聊到天亮的意外友谊，也有撸铁三个月后第一次标准深蹲的雀跃。用标签或搜索快速找到你关心的话题，也可以点赞与收藏，留下你的态度。</p>
+      </div>
+
+      <div class="toolbar">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="撸猫" type="button">撸猫</button>
+        <button class="chip" data-filter="撸串" type="button">撸串</button>
+        <button class="chip" data-filter="撸铁" type="button">撸铁</button>
+        <button class="chip" data-filter="撸片" type="button">撸片</button>
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索手记</label>
+          <input id="searchInput" type="search" placeholder="搜索手记关键词，如 猫、夜宵、深蹲" autocomplete="off">
+        </div>
+      </div>
+
+      <p class="no-result" id="noResult">没有找到匹配的手记，换个关键词试试，或点击“全部”查看所有内容。</p>
+
+      <div class="post-list" id="postList">
+        <article class="post" data-tag="撸猫">
+          <img src="https://images.unsplash.com/photo-1533738363-b7f9aef128ce?auto=format&fit=crop&w=300&q=60" alt="撸撸撸撸撸成员在沙发边撸一只橘色家猫" width="300" height="220" loading="lazy">
+          <div>
+            <h3>第一次在撸撸撸撸撸做撸猫志愿者</h3>
+            <p>原以为只是喂食铲砂，真正上手才发现，最难的是让一只受过惊吓的猫愿意让你摸到第三下。那天我在笼边坐了四十分钟，直到它主动蹭了蹭我的指节。</p>
+            <span class="tag">撸猫</span>
+          </div>
+          <div class="post-actions">
+            <button class="icon-btn like-btn" type="button" data-count="128">♥ 128</button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="post" data-tag="撸串">
+          <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=300&q=60" alt="撸撸撸撸撸夏夜撸串桌上摆满烤串与冰镇饮料" width="300" height="220" loading="lazy">
+          <div>
+            <h3>拼桌拼出来的四年饭搭子</h3>
+            <p>撸撸撸撸撸的夜宵拼桌让我认识了住在同一小区三年的邻居。我们守着同一张桌子从春末吃到入冬，菜单没变，人倒是越坐越满。</p>
+            <span class="tag">撸串</span>
+          </div>
+          <div class="post-actions">
+            <button class="icon-btn like-btn" type="button" data-count="214">♥ 214</button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="post" data-tag="撸铁">
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=300&q=60" alt="撸撸撸撸撸新手在健身房从空杠开始练习深蹲" width="300" height="220" loading="lazy">
+          <div>
+            <h3>从空杠到第一个标准深蹲</h3>
+            <p>撸铁营的教练让我前两周只练动作轨迹，不许加重量。当时觉得枯燥，后来才懂，身体信任是练出来的，不是喊出来的。</p>
+            <span class="tag">撸铁</span>
+          </div>
+          <div class="post-actions">
+            <button class="icon-btn like-btn" type="button" data-count="96">♥ 96</button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="post" data-tag="撸片">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=300&q=60" alt="撸撸撸撸撸主题片单推荐，夜晚关灯准备撸片的老电影画面" width="300" height="220" loading="lazy">
+          <div>
+            <h3>关灯撸片：一份给独处者的秋夜片单</h3>
+            <p>撸撸撸撸撸编辑部这次挑了六部节奏舒缓的老片，共同点是都拍了很多吃饭的镜头。配一杯热茶，把手机放远一点，两小时很快过去。</p>
+            <span class="tag">撸片</span>
+          </div>
+          <div class="post-actions">
+            <button class="icon-btn like-btn" type="button" data-count="153">♥ 153</button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="post" data-tag="撸猫">
+          <img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?auto=format&fit=crop&w=300&q=60" alt="撸撸撸撸撸领养日现场一只等待新家的三花猫" width="300" height="220" loading="lazy">
+          <div>
+            <h3>领养日现场：它自己选了新家</h3>
+            <p>撸撸撸撸撸的领养日不催人决定。有位姑娘来了三次，第三次那只三花自己跳进她怀里，场面安静得没人说话，然后大家一起笑了。</p>
+            <span class="tag">撸猫</span>
+          </div>
+          <div class="post-actions">
+            <button class="icon-btn like-btn" type="button" data-count="187">♥ 187</button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="post" data-tag="撸串">
+          <img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?auto=format&fit=crop&w=300&q=60" alt="撸撸撸撸撸城市撸串地图中冒烟烤炉上的肉串特写" width="300" height="220" loading="lazy">
+          <div>
+            <h3>撸串地图更新：今年新增十一城</h3>
+            <p>从东北的炭火老摊到西南的香料烤法，撸撸撸撸撸今年走访了三十七座城市。地图上多了一行提示：高峰排队超过四十分钟就别硬等，隔壁巷子常有惊喜。</p>
+            <span class="tag">撸串</span>
+          </div>
+          <div class="post-actions">
+            <button class="icon-btn like-btn" type="button" data-count="142">♥ 142</button>
+            <button class="icon-btn save-btn" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="data">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">COMMUNITY DATA · 社区数据</span>
+        <h2>撸撸撸撸撸正在发生的连接</h2>
+        <p>数据会说话，但比数字更重要的是数字背后的人。每一个加入撸撸撸撸撸的人，都在把“撸”变成一次真实的相遇。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>37</b><span>座城市已建立社区群组</span></div>
+        <div class="stat"><b>1,260+</b><span>只待领养动物完成配对</span></div>
+        <div class="stat"><b>86</b><span>场线下撸串夜谈活动</span></div>
+        <div class="stat"><b>24,500</b><span>名成员分享过体验手记</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ · 常见问答</span>
+        <h2>关于撸撸撸撸撸，你可能想知道的</h2>
+        <p>点击下方问题展开答案，如果还有疑问，欢迎在社区群组里直接问我们，通常一天内就会有人回复。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>撸撸撸撸撸是宠物品牌还是生活社区？</span>
+          <span class="arrow" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>两者都不是，也都沾一点。撸撸撸撸撸更接近于一个以“撸”为关键词的生活方式品牌社区：我们既组织撸猫撸狗的领养与志愿活动，也做撸串地图、撸片片单和撸铁入门课。核心只有一件事——帮人把注意力放回当下。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>参加线下活动需要付费吗？</span>
+          <span class="arrow" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>大部分社区活动免费开放，包括撸猫志愿日、撸片主题放映和城市散步。涉及场地或教练成本的撸铁入门营会收取基础费用，用于支付教练与设备，具体金额在每次报名页会写清楚，不做隐藏收费。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>我想投稿体验手记，有什么要求？</span>
+          <span class="arrow" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>撸撸撸撸撸欢迎任何真实经历，篇幅不限，有细节比有文采更重要。可以写一次撸猫失败的经历，也可以写某家撸串摊的辣椒有多辣。投稿前请确认内容为自己原创，涉及他人肖像请先征得同意。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>撸铁新手会不会跟不上课程节奏？</span>
+          <span class="arrow" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>不会。撸撸撸撸撸的力量课按基础分组，第一节课通常只做动作评估与呼吸练习，教练会确认每个人都能安全完成动作后才增加负荷。我们更在意你下周还愿不愿意来，而不是这一组多做几个。</p></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">
+          <span>如何加入自己所在城市的社区群组？</span>
+          <span class="arrow" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-a"><p>在页面底部找到“加入社区”入口，填写城市与感兴趣的场景，我们会把你拉进对应群组。目前已有三十七座城市建立群组，新城市满二十人即可开群，开群后由当地成员自己推选协调人。</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>撸撸撸撸撸</h3>
+        <p style="color:#b9cfdc;font-size:.92rem;">把“撸”过成一种松弛的文化。撸猫、撸串、撸片、撸铁，四条主线记录真实的日常体验，让陪伴与自律都发生在具体的生活里。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#culture">撸撸文化</a></li>
+          <li><a href="#scenes">日常场景</a></li>
+          <li><a href="#journal">体验手记</a></li>
+          <li><a href="#data">社区数据</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>加入社区</h3>
+        <ul>
+          <li><a href="#journal">投稿体验手记</a></li>
+          <li><a href="#scenes">报名线下活动</a></li>
+          <li><a href="#faq">了解领养流程</a></li>
+          <li><a href="#" id="shareLink">复制本站链接</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 撸撸撸撸撸社区 · 保留所有权利</span>
+      <span>本站内容为社区体验记录，活动信息请以群组公告为准</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var posts = Array.prototype.slice.call(document.querySelectorAll('.post'));
+  var searchInput = document.getElementById('searchInput');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    posts.forEach(function(post){
+      var tag = post.getAttribute('data-tag') || '';
+      var text = post.textContent.toLowerCase();
+      var tagOk = (activeFilter === 'all') || (tag === activeFilter);
+      var kwOk = (kw === '') || (tag.toLowerCase().indexOf(kw) > -1) || (text.indexOf(kw) > -1);
+      var ok = tagOk && kwOk;
+      post.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    noResult.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    var liked = false;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      btn.classList.toggle('liked', liked);
+      btn.textContent = liked ? '♥ ' + (base + 1) : '♥ ' + base;
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    var saved = false;
+    btn.addEventListener('click', function(){
+      saved = !saved;
+      btn.classList.toggle('saved', saved);
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到你的手记夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item.open').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = '0px';
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+        a.style.maxHeight = a.scrollHeight + 40 + 'px';
+      }
+    });
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本站链接已复制，欢迎分享给朋友');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('本站链接已复制，欢迎分享给朋友'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  }
+  var shareLink = document.getElementById('shareLink');
+  if(shareLink){
+    shareLink.addEventListener('click', function(e){
+      e.preventDefault();
+      copyLink();
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
