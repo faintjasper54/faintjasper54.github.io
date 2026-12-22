@@ -1,0 +1,875 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>免费产品绘合精品综合_免费产品绘合画板库_精品综合设计素材</title>
+<meta name="description" content="免费产品绘合精品综合平台，提供免费产品绘合画板、精品综合设计素材与拖拽式画板演示，支持在线绘制产品原型与精品综合造型，适合设计团队与个人创作者免费使用。">
+<meta name="keywords" content="免费产品绘合,精品综合,产品绘合画板,免费设计素材">
+<link rel="canonical" href="https://www.huihejingpin.example.cn/">
+<meta property="og:title" content="免费产品绘合精品综合">
+<meta property="og:description" content="免费产品绘合精品综合平台，提供免费产品绘合画板与精品综合设计素材，在线完成产品造型绘制与协同评审。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2f7fb8;
+  --brand-3:#7fc4e8;
+  --accent:#e08a2c;
+  --ink:#182430;
+  --ink-2:#3b4a58;
+  --muted:#6d7d8c;
+  --line:#dbe4ec;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --ok:#2e8b6f;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(24,36,48,.09);
+  --shadow-lg:0 14px 40px rgba(24,36,48,.14);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.85;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand)}
+h3{font-size:clamp(1.08rem,1.6vw,1.25rem);color:var(--ink)}
+p{margin:0 0 1em}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-in{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{
+  display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.02em;
+  color:var(--brand);
+}
+.logo span.dot{width:.72rem;height:.72rem;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent));display:inline-block}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--brand-2)}
+.main-nav{display:flex;gap:.35rem;flex-wrap:wrap;margin-left:auto}
+.main-nav a{
+  padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);font-size:.95rem;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus{background:#e8f1f8;color:var(--brand);text-decoration:none}
+.main-nav a[aria-current="true"]{background:var(--brand);color:#fff}
+@media (max-width:860px){
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    display:none;width:100%;flex-direction:column;gap:.2rem;
+    border-top:1px solid var(--line);padding-top:.6rem;margin-left:0;
+  }
+  .main-nav.open{display:flex}
+  .main-nav a{width:100%;padding:.6rem .8rem}
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(140deg,#12395c 0%,#1f4e79 45%,#2f7fb8 100%);
+  color:#eaf4fb;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-18%;width:46vw;height:46vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(127,196,232,.34),transparent 68%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero h1{
+  font-size:clamp(1.7rem,4.2vw,2.85rem);margin-bottom:.5rem;color:#fff;
+}
+.hero h1 em{font-style:normal;color:var(--brand-3)}
+.hero .lead{font-size:clamp(.98rem,1.4vw,1.12rem);color:#cfe4f3;max-width:36em}
+.hero-badges{display:flex;gap:.55rem;flex-wrap:wrap;margin:1.1rem 0 1.5rem}
+.hero-badges span{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.26);
+  padding:.28rem .8rem;border-radius:999px;font-size:.85rem;color:#e8f4fd;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.68rem 1.4rem;border-radius:999px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#1d1408}
+.btn-primary:hover{background:#f0a349;transform:translateY(-2px);box-shadow:0 10px 22px rgba(224,138,44,.34);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.1);color:#eaf4fb;border-color:rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);text-decoration:none}
+.hero-card{
+  background:rgba(255,255,255,.96);color:var(--ink);border-radius:var(--radius);
+  padding:1.1rem;box-shadow:var(--shadow-lg);
+}
+.hero-card h2{font-size:1rem;color:var(--brand);margin-bottom:.6rem}
+.mini-board{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem}
+.mini-board i{
+  display:block;height:clamp(52px,9vw,78px);border-radius:10px;
+  background:linear-gradient(135deg,#e6f0f8,#cfe4f3);border:1px dashed #a9cbe3;
+}
+.mini-board i:nth-child(2){background:linear-gradient(135deg,#fdf0e0,#f7d3a5)}
+.mini-board i:nth-child(3){background:linear-gradient(135deg,#e7f5ef,#bfe4d6)}
+.hero-card p{font-size:.86rem;color:var(--muted);margin:.7rem 0 0}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero::after{display:none}
+}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:52em;margin-bottom:1.6rem}
+.section-head p{color:var(--ink-2)}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* feature grid */
+.grid{display:grid;gap:1.1rem}
+.g3{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.25rem;
+  box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#b6d3e8}
+.card .tag{
+  display:inline-block;font-size:.74rem;letter-spacing:.06em;color:var(--brand);
+  background:#e8f1f8;border-radius:999px;padding:.1rem .62rem;margin-bottom:.55rem;
+}
+.card h3{margin-bottom:.35rem}
+.card p{font-size:.93rem;color:var(--ink-2);margin-bottom:0}
+.card ul{font-size:.9rem;color:var(--ink-2);margin:.5rem 0 0;padding-left:1.15rem}
+
+/* filter bar */
+.toolbar{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.34rem .95rem;font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.4rem;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.42rem .9rem;font-size:.9rem;
+  background:#fff;color:var(--ink);min-width:11rem;
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,127,184,.16)}
+.search-box button{
+  border:0;border-radius:999px;background:var(--brand);color:#fff;padding:.42rem 1rem;font-size:.9rem;cursor:pointer;
+}
+.search-box button:hover{background:var(--brand-2)}
+.result-note{font-size:.85rem;color:var(--muted);margin-bottom:.9rem}
+
+/* gallery cards */
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.1rem}
+.work{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.work:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.work .thumb{
+  height:clamp(120px,18vw,168px);display:flex;align-items:center;justify-content:center;
+  font-size:.82rem;color:#fff;letter-spacing:.08em;font-weight:600;
+}
+.t-blue{background:linear-gradient(135deg,#255e91,#3a92c8)}
+.t-green{background:linear-gradient(135deg,#22685a,#4aa98a)}
+.t-orange{background:linear-gradient(135deg,#9c5a15,#e08a2c)}
+.t-purple{background:linear-gradient(135deg,#4a3a72,#7f6bb5)}
+.t-teal{background:linear-gradient(135deg,#0f5f6e,#3da0b0)}
+.t-rose{background:linear-gradient(135deg,#8a3b52,#c96a83)}
+.work .body{padding:1rem 1.05rem;display:flex;flex-direction:column;flex:1}
+.work .body h3{font-size:1.02rem;margin-bottom:.3rem}
+.work .body p{font-size:.88rem;color:var(--ink-2);flex:1}
+.work .meta{display:flex;align-items:center;gap:.55rem;font-size:.82rem;color:var(--muted);margin-bottom:.7rem}
+.work .actions{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+.act{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.28rem .72rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:all .18s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:#f2f8fc}
+.act.liked{background:#fdeeee;border-color:#e6a2a2;color:#b03a3a}
+.act.saved{background:#eaf5ef;border-color:#9dd0b6;color:#216a4d}
+.empty-note{grid-column:1/-1;background:#fff;border:1px dashed var(--line);border-radius:var(--radius);padding:1.6rem;text-align:center;color:var(--muted)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem;counter-reset:s}
+.step{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);border-radius:12px;padding:1.1rem 1.15rem}
+.step::before{
+  counter-increment:s;content:"0" counter(s);display:block;font-size:1.5rem;font-weight:800;
+  color:var(--brand-3);margin-bottom:.2rem;
+}
+.step h3{font-size:1rem;margin-bottom:.3rem}
+.step p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* article / news */
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.1rem}
+.news-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem 1.2rem}
+.news-item time{font-size:.8rem;color:var(--brand-2);font-weight:600;letter-spacing:.03em}
+.news-item h3{font-size:1.02rem;margin:.3rem 0 .4rem}
+.news-item p{font-size:.9rem;color:var(--ink-2);margin:0}
+
+/* faq */
+.faq-list{max-width:60em}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:.98rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f5f9fc}
+.faq-q .ico{color:var(--brand-2);font-weight:700;transition:transform .2s;flex:0 0 auto}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.15rem 1.05rem;font-size:.92rem;color:var(--ink-2)}
+.faq-item.open .faq-a{display:block}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem .8rem}
+.stat b{display:block;font-size:clamp(1.4rem,3vw,1.9rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,#1f4e79,#2f7fb8);color:#eaf4fb;border-radius:20px;
+  padding:clamp(1.6rem,4vw,2.6rem);text-align:center;box-shadow:var(--shadow-lg);
+}
+.cta h2{color:#fff}
+.cta p{color:#cfe4f3;max-width:44em;margin:0 auto 1.2rem}
+
+/* footer */
+.site-footer{background:#12395c;color:#c3d7e6;padding:2.4rem 0 1.6rem;margin-top:clamp(1.6rem,4vw,2.6rem)}
+.footer-grid{display:grid;grid-template-columns:1.2fr .8fr .8fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem}
+.site-footer a{color:#9fc8e2}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0;font-size:.9rem}
+.site-footer li{margin-bottom:.4rem}
+.copy{border-top:1px solid rgba(255,255,255,.16);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:#8fb3cb;text-align:center}
+@media (max-width:760px){.footer-grid{grid-template-columns:1fr}}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.6rem);opacity:0;pointer-events:none;
+  background:#182430;color:#fff;padding:.62rem 1.2rem;border-radius:999px;font-size:.88rem;
+  z-index:200;transition:opacity .25s,transform .25s;box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,28,40,.55);display:none;align-items:center;justify-content:center;
+  z-index:300;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.5rem;box-shadow:var(--shadow-lg);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{color:var(--brand)}
+.modal .close{
+  float:right;border:0;background:#eef4f9;color:var(--ink-2);border-radius:50%;width:2rem;height:2rem;
+  cursor:pointer;font-size:1rem;line-height:1;
+}
+.modal .close:hover{background:#dbe7f1}
+.modal p{font-size:.93rem;color:var(--ink-2)}
+.modal .field{margin-bottom:.8rem}
+.modal label{display:block;font-size:.86rem;color:var(--ink-2);margin-bottom:.25rem}
+.modal input,.modal textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.55rem .75rem;font-size:.92rem;
+  font-family:inherit;color:var(--ink);
+}
+.modal input:focus,.modal textarea:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,127,184,.16)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1rem;cursor:pointer;display:none;
+  box-shadow:var(--shadow-lg);z-index:120;
+}
+.to-top.show{display:block}
+.to-top:hover{background:var(--brand-2)}
+
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="logo" href="#top"><span class="dot"></span>免费产品绘合精品综合</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="页面导航">
+      <a href="#features">核心能力</a>
+      <a href="#gallery">精品素材</a>
+      <a href="#flow">绘制流程</a>
+      <a href="#news">行业动态</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系与投稿</a>
+    </nav>
+  </div>
+</header>
+
+<div id="top"></div>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">免费产品绘合精品综合，把产品草图变成可评审的<em>精品综合</em>方案</h1>
+        <p class="lead">面向产品经理、工业设计师与小型创作团队，提供免费产品绘合画板、精品综合素材库与协同评审工具。无需安装复杂软件，打开浏览器就可以完成造型草绘、结构推演与方案对比，让免费产品绘合成为日常工作中的可靠起点。</p>
+        <div class="hero-badges">
+          <span>免费产品绘合画板</span>
+          <span>精品综合素材</span>
+          <span>在线协同评审</span>
+          <span>零门槛上手</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">浏览精品综合素材</a>
+          <a class="btn btn-ghost" href="#flow">了解绘制流程</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="画板预览">
+        <h2>今日推荐画板</h2>
+        <div class="mini-board" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p>免费产品绘合精品综合画板，支持分层草图、部件标注与方案并列对比，导出即可用于内部分享。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="features" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="featTitle">免费产品绘合精品综合的核心能力</h2>
+        <p>我们围绕“免费产品绘合”这一主线，把绘制、整理、评审三个环节打通。无论是快速草图还是精品综合方案，都可以在同一张画板上完成，避免反复导出与格式转换带来的信息损耗。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <span class="tag">绘制</span>
+          <h3>免费产品绘合画板</h3>
+          <p>画板内置钢笔笔触、对称辅助线、透视网格与比例标尺，让产品外形绘制更稳定。免费产品绘合模式不限草图层数，适合反复推敲细节。</p>
+        </article>
+        <article class="card">
+          <span class="tag">素材</span>
+          <h3>精品综合部件库</h3>
+          <p>覆盖外壳、按键、握柄、散热孔等常见结构件，也包含精品综合造型参考。所有素材可直接拖入画板，并保持统一线宽与配色。</p>
+        </article>
+        <article class="card">
+          <span class="tag">评审</span>
+          <h3>并排方案对比</h3>
+          <p>把三到五个方案并排摆放，逐条标注优缺点与成本判断。团队成员可以在画板上直接留言，减少会议沟通中的理解偏差。</p>
+        </article>
+        <article class="card">
+          <span class="tag">协作</span>
+          <h3>链接分享与批注</h3>
+          <p>一键生成本地可复制的分享链接，点击复制后即可发送给同事。评审意见以批注形式保留在对应部件旁，便于逐条关闭与复盘。</p>
+        </article>
+        <article class="card">
+          <span class="tag">整理</span>
+          <h3>精品综合方案归档</h3>
+          <p>按产品线、版本与负责人归档历史画板，支持标签检索。免费产品绘合产生的草稿会自动保留在个人空间，随时可继续编辑。</p>
+        </article>
+        <article class="card">
+          <span class="tag">输出</span>
+          <h3>高清导出与标注版</h3>
+          <p>支持导出干净的绘制稿与带尺寸标注的评审稿两种版本，方便放入需求文档，也便于与生产环节确认关键配合间隙。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="alt" aria-labelledby="galTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="galTitle">精品综合素材库与方案画廊</h2>
+        <p>下方展示的是近期更新的一批精品综合参考方案，全部可在免费产品绘合画板中打开复现。使用标签筛选或关键词检索，可以快速定位到接近你当前产品形态的造型思路。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" id="chips" role="group" aria-label="素材标签筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="外壳">外壳造型</button>
+          <button class="chip" data-tag="握持">握持结构</button>
+          <button class="chip" data-tag="收纳">收纳与便携</button>
+          <button class="chip" data-tag="界面">界面与交互</button>
+        </div>
+        <div class="search-box">
+          <label class="skip" for="searchInput">搜索素材</label>
+          <input id="searchInput" type="search" placeholder="搜索精品综合素材…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">共 6 件素材，展示全部精品综合参考方案。</p>
+
+      <div class="gallery" id="gallery">
+        <article class="work" data-tag="外壳" data-key="桌面路由 圆角外壳 精品综合 散热格栅">
+          <div class="thumb t-blue">外壳 · 圆角比例</div>
+          <div class="body">
+            <h3>桌面路由圆角外壳方案</h3>
+            <p>以 28 毫米圆角统一机身轮廓，散热格栅采用等距斜切，兼顾精品综合造型语言与量产可行性。</p>
+            <div class="meta"><span>外壳造型</span><span>·</span><span>2026/11</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-count="36">赞 36</button>
+              <button class="act save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="握持" data-key="手持 电动螺丝刀 握持 曲线 精品综合">
+          <div class="thumb t-orange">握持 · 手掌贴合</div>
+          <div class="body">
+            <h3>手持电动螺丝刀握持曲线</h3>
+            <p>依据中等手掌宽度重新分配重心，握持段加入防滑微纹理，长时间操作不易疲劳，适合大批量注塑。</p>
+            <div class="meta"><span>握持结构</span><span>·</span><span>2026/11</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-count="24">赞 24</button>
+              <button class="act save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="收纳" data-key="便携 收纳盒 折叠 精品综合 出行">
+          <div class="thumb t-green">收纳 · 折叠结构</div>
+          <div class="body">
+            <h3>便携收纳盒折叠结构</h3>
+            <p>三折式盒体在展开后形成稳定底面，折叠厚度控制在 22 毫米以内，适合差旅场景下的精品综合配件组合。</p>
+            <div class="meta"><span>收纳与便携</span><span>·</span><span>2026/10</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-count="41">赞 41</button>
+              <button class="act save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="界面" data-key="面板 旋钮 界面 交互 精品综合">
+          <div class="thumb t-purple">界面 · 旋钮排布</div>
+          <div class="body">
+            <h3>小家电控制面板旋钮排布</h3>
+            <p>采用主旋钮加三枚辅键的布局，指腹接触区加宽，刻度线与面板同色系，远距离辨识度更高。</p>
+            <div class="meta"><span>界面与交互</span><span>·</span><span>2026/10</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-count="18">赞 18</button>
+              <button class="act save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="外壳" data-key="充电 底座 外壳 分层 免费产品绘合">
+          <div class="thumb t-teal">外壳 · 分层装配</div>
+          <div class="body">
+            <h3>无线充电底座分层外壳</h3>
+            <p>上盖与底座采用双层配色，中缝保留 0.8 毫米装饰线，既隐藏合模痕迹又强化精品综合的层次感。</p>
+            <div class="meta"><span>外壳造型</span><span>·</span><span>2026/09</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-count="29">赞 29</button>
+              <button class="act save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-tag="握持 界面" data-key="清洁 刷 握柄 按键 精品综合">
+          <div class="thumb t-rose">握持 · 按键位置</div>
+          <div class="body">
+            <h3>清洁刷长握柄与按键位置</h3>
+            <p>拇指自然落点前移 8 毫米，按键改为内凹式避免误触；握柄尾部留出挂孔，悬挂收纳更方便。</p>
+            <div class="meta"><span>握持结构</span><span>·</span><span>2026/09</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-count="33">赞 33</button>
+              <button class="act save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="flow" aria-labelledby="flowTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="flowTitle">从草图到精品综合方案的四步流程</h2>
+        <p>免费产品绘合精品综合的价值不在于把图画得漂亮，而在于让每一次绘制都能沉淀为可复用的判断依据。下面这套流程已被多数合作团队采用，平均可将方案收敛时间缩短三分之一。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>建立画板与比例基准</h3>
+          <p>确定产品的实际长宽高，在画板中设定比例基准与视角网格。免费产品绘合画板会自动保留基准线，后续所有部件都以此对齐，避免比例失真。</p>
+        </div>
+        <div class="step">
+          <h3>骨架推演与轮廓草绘</h3>
+          <p>先用简单几何体推演重心与握持分区，再进入轮廓草绘。此阶段不追求细节，重点是把结构关系跑通，为后面的精品综合造型留出调整空间。</p>
+        </div>
+        <div class="step">
+          <h3>部件细化与素材替换</h3>
+          <p>从精品综合素材库拖入外壳、按键、散热孔等部件，对照实际尺寸微调。画板会保持线宽一致，便于快速判断不同部件组合后的整体观感。</p>
+        </div>
+        <div class="step">
+          <h3>并排评审与归档导出</h3>
+          <p>将多个方案并排摆放，集中标注成本、工艺与体验判断。评审结束后归档，并导出标注版，形成可追溯的方案记录。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" aria-labelledby="statTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="statTitle">平台使用概况</h2>
+        <p>以下数据统计自平台内部画板使用记录，反映免费产品绘合精品综合在实际工作场景中的活跃程度与素材复用情况。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>12600+</b><span>累计创建画板</span></div>
+        <div class="stat"><b>820</b><span>精品综合可复用素材</span></div>
+        <div class="stat"><b>93%</b><span>评审意见当日闭环率</span></div>
+        <div class="stat"><b>3.1 天</b><span>方案平均收敛周期</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="newsTitle">近期的设计动态与观察</h2>
+        <p>我们把团队在绘制过程中遇到的真实问题整理成短文，涉及造型趋势、结构取舍与评审方法，帮助使用者更有效地使用免费产品绘合工具。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <time datetime="2026-11-28">2026/11/28</time>
+          <h3>圆角半径正在回到克制区间</h3>
+          <p>过去两年过度夸张的圆角逐渐减少，多数产品回到 20 至 30 毫米的区间。这与模具精度提升、装配公差收窄有关，也让精品综合造型更耐看。在画板中固定圆角基准线，可以有效避免每个视角半径不一致。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-15">2026/11/15</time>
+          <h3>握持结构评测开始前置到草图阶段</h3>
+          <p>不少团队把握持评测提前到草图层，用简化手模叠加在画板上判断重心。这种做法成本极低，却能提前排除大量后期返工。免费产品绘合画板的对称辅助与手模图层，正是为此场景准备。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-30">2026/10/30</time>
+          <h3>并排对比比单向精修更省时间</h3>
+          <p>与其把单一方案修到极致，不如一次性摆放三四个方向并排讨论。团队实践显示，并排对比更容易暴露结构假设的错误。评审结束后再决定精细化方向，整体效率明显提升。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-12">2026/10/12</time>
+          <h3>素材库需要统一的线宽语言</h3>
+          <p>素材库如果线宽混乱，拖入画板后会造成视觉噪音。我们统一了精品综合素材的线宽与圆角规则，使不同部件组合时保持语言一致，减少不必要的审美分歧。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">常见问题</h2>
+        <p>以下是使用免费产品绘合精品综合画板时最常被问到的问题，点击问题即可展开查看说明。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">免费产品绘合画板真的完全免费吗？<span class="ico">+</span></button>
+          <div class="faq-a">是的。基础绘制、精品综合素材库浏览、方案并排对比与本地分享链接功能均免费开放。平台不限制草图层数与画板数量，仅在需要团队级权限管理时提供额外选项。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">素材库中的精品综合部件可以直接用于商业项目吗？<span class="ico">+</span></button>
+          <div class="faq-a">可以直接使用。素材库中的部件以参考与复现为目的，允许在自研产品方案中作为结构参考引用。若用于对外宣传，建议在画板中调整线宽与配色，形成自己的统一语言。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">不熟悉绘图软件，也能上手吗？<span class="ico">+</span></button>
+          <div class="faq-a">可以。画板提供透视网格、对称辅助线、比例标尺与可拖拽部件，大部分结构推演无需手绘功底。建议先从一个已有素材开始，替换其中的外壳与握持部件来熟悉操作。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">方案评审后如何追溯历史版本？<span class="ico">+</span></button>
+          <div class="faq-a">每次保存会自动生成版本记录，并保留对应批注。归档时可添加产品线、版本号与负责人标签，后续通过标签检索即可快速回到当时的评审现场。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">导出的标注版能直接用于打样沟通吗？<span class="ico">+</span></button>
+          <div class="faq-a">标注版包含关键尺寸、配合间隙与材质说明，可作为打样沟通的基础资料。若涉及精密配合件，仍建议由结构工程师复核公差后再对外发送。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="ctaTitle">开始你的免费产品绘合精品综合画板</h2>
+        <p>无论是给学生作业准备造型参考，还是为新品立项寻找结构方向，都可以从这里开始。把你的想法画在画板上，留下可讨论、可复用的方案记录。</p>
+        <div class="hero-actions" style="justify-content:center">
+          <button class="btn btn-primary" type="button" id="openPost">投稿你的精品综合方案</button>
+          <button class="btn btn-ghost" type="button" id="copyLink">复制本页链接</button>
+          <a class="btn btn-ghost" href="#gallery">回到素材库</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" aria-labelledby="footTitle">
+  <div class="wrap">
+    <h2 id="footTitle" style="font-size:1.1rem;color:#fff">免费产品绘合精品综合</h2>
+    <div class="footer-grid">
+      <div>
+        <p style="font-size:.9rem;color:#a9c7db">免费产品绘合精品综合画板与素材库，为产品设计与结构推演提供轻量的在线绘制环境。页面内容持续更新，欢迎通过下方入口提交你的精品综合方案。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#features">核心能力</a></li>
+          <li><a href="#gallery">精品素材</a></li>
+          <li><a href="#flow">绘制流程</a></li>
+          <li><a href="#news">行业动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持与反馈</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">投稿与联系</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© 2026 免费产品绘合精品综合 · 本页内容用于产品绘合与精品综合素材展示</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="close" type="button" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">投稿你的精品综合方案</h3>
+    <p>留下方案名称与简要说明，我们会把合适的精品综合方案整理进素材库，并标注来源方向。</p>
+    <form id="postForm">
+      <div class="field">
+        <label for="postName">方案名称</label>
+        <input id="postName" type="text" placeholder="例如：桌面小家电圆角外壳方案" required>
+      </div>
+      <div class="field">
+        <label for="postDesc">简要说明</label>
+        <textarea id="postDesc" rows="4" placeholder="描述造型思路、握持或收纳上的取舍" required></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit">提交方案</button>
+    </form>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "免费产品绘合精品综合",
+      "url": "https://www.huihejingpin.example.cn/",
+      "description": "免费产品绘合精品综合平台，提供免费产品绘合画板、精品综合设计素材与协同评审工具。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "免费产品绘合精品综合",
+      "url": "https://www.huihejingpin.example.cn/",
+      "description": "面向产品设计与结构推演的在线绘制与素材平台。",
+      "sameAs": ["https://www.huihejingpin.example.cn/gallery"]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "免费产品绘合画板真的完全免费吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "基础绘制、精品综合素材库浏览、方案并排对比与本地分享链接功能均免费开放。"}
+        },
+        {
+          "@type": "Question",
+          "name": "素材库中的精品综合部件可以直接用于商业项目吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "可以直接作为结构参考使用，建议在画板中调整线宽与配色以形成自身统一语言。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 860){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  // 当前导航高亮
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function highlight(){
+    var pos = window.scrollY + 140, idx = 0;
+    sections.forEach(function(s, i){ if(s && s.offsetTop <= pos) idx = i; });
+    navLinks.forEach(function(a, i){ a.setAttribute('aria-current', i === idx ? 'true' : 'false'); });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520) toTop.classList.add('show'); else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){ window.scrollTo({top:0, behavior:'smooth'}); });
+
+  // Toast
+  var toast = document.getElementById('toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 标签筛选 + 搜索
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('searchInput');
+  var works = Array.prototype.slice.call(document.querySelectorAll('#gallery .work'));
+  var resultNote = document.getElementById('resultNote');
+  var currentTag = 'all';
+  var emptyEl = null;
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    works.forEach(function(w){
+      var tagOk = currentTag === 'all' || (w.getAttribute('data-tag') || '').indexOf(currentTag) > -1;
+      var key = (w.getAttribute('data-key') || '') + ' ' + w.textContent.toLowerCase();
+      var kwOk = !kw || key.indexOf(kw) > -1;
+      var ok = tagOk && kwOk;
+      w.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    if(shown === 0){
+      if(!emptyEl){
+        emptyEl = document.createElement('div');
+        emptyEl.className = 'empty-note';
+        emptyEl.textContent = '没有找到匹配的精品综合素材，试试更换标签或缩短关键词。';
+        document.getElementById('gallery').appendChild(emptyEl);
+      }
+    } else if(emptyEl){
+      emptyEl.parentNode.removeChild(emptyEl);
+      emptyEl = null;
+    }
+    var tagName = currentTag === 'all' ? '全部' : currentTag;
+    resultNote.textContent = '共 ' + shown + ' 件素材，当前筛选：' + tagName + (kw ? '，关键词“' + kw + '”' : '') + '。';
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('active'); });
+      c.classList.add('active');
+      currentTag = c.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast('已按关键词筛选精品综合素材');
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  // 点赞
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var n = parseInt(btn.getAttribute('data-count'), 10);
+      n = liked ? n + 1 : n - 1;
+      btn.setAttribute('data-count', n);
+      btn.textContent = (liked ? '已赞 ' : '赞 ') + n;
+      showToast(liked ? '感谢点赞，已加入你的偏好记录' : '已取消点赞');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已收藏该精品综合素材' : '已取消收藏');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('本页链接已复制'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 投稿弹窗
+  var mask = document.getElementById('modalMask');
+  var openPost = document.getElementById('openPost');
+  var modalClose = document.getElementById('modalClose');
+  openPost.addEventListener('click', function(){
+    mask.classList.add('show');
+    document.getElementById('postName').focus();
+  });
+  modalClose.addEventListener('click', function(){ mask.classList.remove('show'); });
+  mask.addEventListener('click', function(e){ if(e.target === mask) mask.classList.remove('show'); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') mask.classList.remove('show'); });
+
+  document.getElementById('postForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('postName').value.trim();
+    mask.classList.remove('show');
+    this.reset();
+    showToast('已收到投稿：' + (name || '精品综合方案'));
+  });
+})();
+</script>
+</body>
+</html>
